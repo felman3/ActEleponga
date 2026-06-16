@@ -18,6 +18,9 @@ const MAPPING = {
   'paperplane.fill': 'send',
   'chevron.left.forwardslash.chevron.right': 'code',
   'chevron.right': 'chevron-right',
+  'wrench.and.screwdriver.fill': 'build',
+  'folder.fill': 'folder',
+  'envelope.fill': 'email',
 } as IconMapping;
 
 /**
